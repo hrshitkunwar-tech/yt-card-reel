@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt-card-reel"
+version = "0.1.0"
+description = "Render YouTube-style video result cards as transparent PNGs for compositing into short videos."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.1"]
+keywords = ["youtube", "pillow", "video", "overlay", "reels", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Graphics",
+]
+
+[project.optional-dependencies]
+url = ["yt-dlp"]
+
+[project.urls]
+Homepage = "https://mindlyft.io/r/gh"
+
+[project.scripts]
+yt-card = "card_maker:main"
+
+[tool.setuptools]
+py-modules = ["card_maker"]
