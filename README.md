@@ -1,5 +1,7 @@
 # yt-card-reel
 
+[![tests](https://github.com/hrshitkunwar-tech/yt-card-reel/actions/workflows/test.yml/badge.svg)](https://github.com/hrshitkunwar-tech/yt-card-reel/actions/workflows/test.yml) [![secret scan](https://github.com/hrshitkunwar-tech/yt-card-reel/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hrshitkunwar-tech/yt-card-reel/actions/workflows/secret-scan.yml) [![release](https://img.shields.io/github/v/release/hrshitkunwar-tech/yt-card-reel)](https://github.com/hrshitkunwar-tech/yt-card-reel/releases) [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](pyproject.toml)
+
 A command-line tool that renders a YouTube-style video result card as a transparent PNG, ready to overlay on a short video.
 
 ## What it does
